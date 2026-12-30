@@ -1,10 +1,14 @@
 # BuyerIntent MCP
 
+[![BuyerIntent MCP server](https://glama.ai/mcp/servers/XingMXTeam/buyer-intent-mcp/badges/score.svg)](https://glama.ai/mcp/servers/XingMXTeam/buyer-intent-mcp)
+[![BuyerIntent MCP connector](https://glama.ai/mcp/connectors/io.github.XingMXTeam/buyer-intent-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.XingMXTeam/buyer-intent-mcp)
+
 > **Real-time B2B buyer, competitor-switching, paid bounty, and hiring leads for Claude Code, Cursor, Claude Desktop & autonomous sales agents.**
 
 - **Hosted Streamable HTTP MCP Endpoint**: `https://maoxunxing.com/ai/api/buyer-intent-mcp/`
 - **Live Web Console & Search Preview**: [https://maoxunxing.com/ai/buyer-intent/](https://maoxunxing.com/ai/buyer-intent/)
 - **Official MCP Registry ID**: `io.github.XingMXTeam/buyer-intent-mcp`
+- **Glama Directory**: [Connector](https://glama.ai/mcp/connectors/io.github.XingMXTeam/buyer-intent-mcp) · [Server](https://glama.ai/mcp/servers/XingMXTeam/buyer-intent-mcp)
 
 ---
 
